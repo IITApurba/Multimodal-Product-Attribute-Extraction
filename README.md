@@ -1,7 +1,7 @@
 # 🛒 Amazon ML Challenge 2025
 
 **Team Name:** Kgp_paglus
-**Team Members:** Shusmit Sarkar, Sarthak Majumder, Apurba Kumar  
+**Team Members:** Shusmit Sarkar, Sarthak Majumder, Apurba Kumar Show
 
 ---
 
